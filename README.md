@@ -4,10 +4,6 @@
 
 Built an Azure monitoring setup for a Linux virtual machine. Configured Syslog collection, CPU monitoring, alert notifications and an incident message workflow using Azure services.
 
-## Architecture
-
-![Azure Monitoring Architecture](docs/architecture/architecture.png)
-
 ## Azure Resources
 
 | Resource | Name |

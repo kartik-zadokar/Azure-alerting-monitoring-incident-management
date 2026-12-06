@@ -44,15 +44,36 @@ Built an Azure monitoring setup for a Linux virtual machine. Configured Syslog c
 ## Repository Structure
 
 ```text
-docs/
-├── architecture/
-│   └── architecture.md
-└── implementation/
-    ├── 01-resource-setup.md
-    ├── 02-kql-investigation.md
-    ├── 03-cpu-monitoring-and-alerts.md
-    ├── 04-logic-app-integration.md
-    └── 05-service-bus-integration.md
+Azure-alerting-monitoring-incident-management/
+│
+├── README.md
+│
+├── docs/
+│   ├── architecture/
+│   │   └── architecture.md
+│   │
+│   └── implementation/
+│       ├── 01-resource-setup.md
+│       ├── 02-kql-investigation.md
+│       ├── 03-cpu-monitoring-and-alerts.md
+│       ├── 04-logic-app-integration.md
+│       └── 05-service-bus-integration.md
+│
+└── screenshots/
+    ├── resource-setup/
+    │   └── Azure resource configuration screenshots
+    │
+    ├── monitoring/
+    │   └── Linux VM, CPU testing and KQL results
+    │
+    ├── alerts/
+    │   └── Alert configuration, firing and notification evidence
+    │
+    ├── logic-app/
+    │   └── Workflow configuration and run history
+    │
+    └── service-bus/
+        └── Namespace, queue, role assignment and message evidence
 ```
 
 ## Documentation
